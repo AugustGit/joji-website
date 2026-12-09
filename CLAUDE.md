@@ -41,7 +41,6 @@ The site is bilingual. The app is already in French and English.
 
 ## Placeholders still in the pages
 
-- **TestFlight link:** every App Store button uses `https://testflight.apple.com/join/YOUR-CODE`. Search and replace once Austin sends the real link.
 - **Picture spots** marked with `data-placeholder` (dashed outline): the home page video ("Video from the beta site"), the About mission photo, the AT Protocol post photo. Replace each `<div data-placeholder ...>` with an `<img>` or `<video>` of the same size.
 - Blog posts end with a "The full post is coming soon" box. Swap it for the article when written.
 
