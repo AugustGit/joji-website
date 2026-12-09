@@ -58,3 +58,7 @@ details[open] .chev{transform:rotate(180deg)}
   .hero-phone-a,.hero-phone-b{width:160px!important}
   .hero-phone-b{left:calc(100% - 160px)!important}
 }
+
+@media (max-width: 768px){
+  .about-hero-deco{display:none!important;visibility:hidden!important}
+}
