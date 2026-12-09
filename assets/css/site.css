@@ -49,6 +49,7 @@ details[open] .chev{transform:rotate(180deg)}
   .hero-phone-b{box-sizing:border-box!important;width:180px!important;left:calc(100% - 180px)!important;top:76px!important}
   .hero-phone-chip{left:8px!important;bottom:24px!important;font-size:14px!important}
   .br{width:360px!important;height:360px!important;right:-110px!important}
+  .joy-badge{display:none!important}
 }
 
 @media (max-width: 380px){
