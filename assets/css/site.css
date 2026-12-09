@@ -1,0 +1,44 @@
+/* Joji site styles.
+   Most layout and colour is inline on each element (exported from the design canvas).
+   This file holds the shared basics and every animation. */
+
+body{margin:0;background:#17302A}
+a{color:#CFE6C2;text-decoration:none}
+a:hover{color:#FFFFFF}
+
+/* Floating phones, chips and the breathing circle */
+@keyframes floatA{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-18px) rotate(-2deg)}}
+@keyframes floatB{0%,100%{transform:translateY(0) rotate(5deg)}50%{transform:translateY(14px) rotate(3deg)}}
+@keyframes breathe{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.12);opacity:.85}}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.fa{animation:floatA 7s ease-in-out infinite}
+.fb{animation:floatB 8s ease-in-out infinite}
+.br{animation:breathe 9s ease-in-out infinite}
+.bob1{animation:bob 5s ease-in-out infinite}
+.bob2{animation:bob 6s ease-in-out -2s infinite}
+.bob3{animation:bob 7s ease-in-out -4s infinite}
+
+/* Scrolling ticker (the list is written twice, so -50% loops seamlessly) */
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.marq{animation:slide 80s linear infinite}
+.marq-short{animation-duration:60s}
+
+/* Rotating "Joy of Joining In" badge on the blog */
+@keyframes spin{to{transform:rotate(360deg)}}
+.spin{animation:spin 24s linear infinite}
+
+.pill{transition:transform .25s}
+.pill:hover{transform:translateY(-3px)}
+
+/* How-to accordions */
+summary::-webkit-details-marker{display:none}
+.chev{flex:none;transition:transform .25s}
+details[open] .chev{transform:rotate(180deg)}
+
+/* Popups (Android beta, Contact fallback) */
+.modal[hidden]{display:none!important}
+
+/* Spots still waiting for a real photo or video */
+[data-placeholder]{outline:2px dashed rgba(47,122,90,.35);outline-offset:-2px}
+
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

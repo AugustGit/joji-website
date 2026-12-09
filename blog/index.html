@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog · Joji</title>
+<meta name="description" content="Joji is a humane-tech social app that helps you spend less time online and more time together.">
+<link rel="icon" type="image/png" href="../assets/shared/joji-star.png">
+<link rel="alternate" hreflang="en" href="https://www.joji.ca/blog/">
+<link rel="alternate" hreflang="fr" href="https://www.joji.ca/fr/blog/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+<div style="font-family: Nunito, system-ui, sans-serif; color: #F4F8EF; background: #17302A; min-height: 100vh; overflow: hidden">
+  <header style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+    <a href="../" style="display: flex; align-items: center; gap: 12px; color: #FFFFFF; font-weight: 900; font-size: 28px">
+      <img src="../assets/shared/joji-star.png" alt="" style="width: 40px; height: 40px">
+      joji
+    </a>
+    <nav style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+      <a href="../about/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">About</a>
+      <a href="../howto/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">How it works</a>
+      <a href="../blog/" aria-current="page" style="padding: 12px 18px; border-radius: 999px; font-weight: 800; font-size: 16px; background: #2F5A44; color: #FFFFFF">Blog</a>
+      <a href="../fr/blog/" lang="fr" hreflang="fr" style="padding: 12px 18px; border-radius: 999px; font-weight: 800; font-size: 16px; color: #FF7A9E">Français</a>
+      <a href="mailto:hello@joji.ca" data-contact style="padding: 12px 22px; border-radius: 999px; font-weight: 800; font-size: 16px; background: #00C2C0; color: #0E2420">Contact</a>
+    </nav>
+  </header>
+
+  <section style="max-width: 1240px; margin: 0 auto; padding: 48px 32px 80px; position: relative; display: flex; flex-direction: column; gap: 24px">
+    <div aria-hidden="true" style="position: absolute; right: 80px; top: 10px; width: 320px; height: 320px; border-radius: 50%; background: #2F5A44">
+      <svg class="spin" width="320" height="320" viewBox="0 0 200 200" style="position: absolute; inset: 0"><defs><path id="joyring" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/></defs><text font-family="Nunito, sans-serif" font-weight="900" font-size="14.5" fill="#A9D69A"><textPath href="#joyring" textLength="490" lengthAdjust="spacing">JOY OF JOINING IN  ·  JOY OF JOINING IN  ·  </textPath></text></svg>
+      <img src="../assets/shared/joji-star.png" alt="" style="position: absolute; left: 50%; top: 50%; width: 120px; height: 120px; margin: -60px 0 0 -60px">
+    </div>
+    <span style="position: relative; align-self: flex-start; padding: 8px 16px; border-radius: 999px; background: #244A3B; color: #A9D69A; font-weight: 800; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">Blog</span>
+    <h1 style="position: relative; margin: 0; font-size: 68px; line-height: 1.02; font-weight: 900; letter-spacing: -.02em; max-width: 760px">Notes from <span style="color: #A9D69A">building Joji</span></h1>
+    <p style="position: relative; margin: 0; font-size: 21px; line-height: 1.55; color: #CFE0C7; max-width: 600px">What we’re learning as we build, and where Joji is headed next.</p>
+  </section>
+
+  <section style="background: #F4F1E6; color: #17302A; border-radius: 56px 56px 0 0; padding: 96px 32px">
+    <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
+
+      <article style="display: flex; flex-wrap: wrap; background: #FFFFFF; border-radius: 40px; overflow: hidden">
+        <div data-placeholder style="flex: 1 1 480px; min-width: 0; min-height: 360px; background: #CFE0C7; color: #2F5A44; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 17px">Post photo</div>
+        <div style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; padding: 48px; display: flex; flex-direction: column; gap: 18px">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+            <span style="padding: 6px 14px; border-radius: 999px; background: #D2F3F2; color: #00807E; font-weight: 800; font-size: 13px; letter-spacing: .06em; text-transform: uppercase">Behind the build</span>
+            <span style="font-size: 15px; color: #47604F">December 2026</span>
+          </div>
+          <h2 style="margin: 0; font-size: 38px; line-height: 1.08; font-weight: 900">Exploring AT Protocol Spaces for Joji</h2>
+          <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #47604F">We’re looking at building parts of Joji on the AT Protocol, the open network behind Bluesky. It could give you real ownership of your data and the freedom to take it with you. It could also let you sign in with one identity and find friends you already follow.</p>
+          <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #47604F">Spaces caught our eye for one reason: when someone joins your Joji network, they could see your open plans right away. We haven’t decided yet, and we’d love to hear what you think.</p>
+          <a href="../blog/exploring-at-protocol-spaces/" style="align-self: flex-start; display: flex; align-items: center; gap: 10px; margin-top: 4px; padding: 14px 24px; border-radius: 999px; background: #17302A; color: #FFFFFF; font-weight: 800; font-size: 16px">Read the post
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <span style="font-size: 15px; color: #47604F">By <strong style="color: #17302A">Austin Metka</strong>, founder</span>
+        </div>
+      </article>
+
+      <article style="display: flex; flex-wrap: wrap-reverse; background: #FFFFFF; border-radius: 40px; overflow: hidden">
+        <div style="flex: 1 1 440px; min-width: 0; box-sizing: border-box; padding: 48px; display: flex; flex-direction: column; gap: 18px">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+            <span style="padding: 6px 14px; border-radius: 999px; background: #DDEFD3; color: #2F7A5A; font-weight: 800; font-size: 13px; letter-spacing: .06em; text-transform: uppercase">Beta</span>
+            <span style="font-size: 15px; color: #47604F">November 2026</span>
+          </div>
+          <h2 style="margin: 0; font-size: 38px; line-height: 1.08; font-weight: 900">What our beta testers taught us</h2>
+          <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #47604F">This fall, a small group of testers put the first version of Joji through its paces. They hunted for bugs and told us honestly what felt easy and what didn’t.</p>
+          <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #47604F">Here’s what we heard and what we’ve changed before launch. A big thank you to everyone who joined in.</p>
+          <a href="../blog/what-our-beta-testers-taught-us/" style="align-self: flex-start; display: flex; align-items: center; gap: 10px; margin-top: 4px; padding: 14px 24px; border-radius: 999px; background: #17302A; color: #FFFFFF; font-weight: 800; font-size: 16px">Read the post
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <span style="font-size: 15px; color: #47604F">By <strong style="color: #17302A">Austin Metka</strong>, founder</span>
+        </div>
+        <div style="flex: 1 1 480px; min-width: 0; min-height: 360px; background: #DDEFD3; display: flex; align-items: center; justify-content: center; gap: 16px; padding: 40px 24px; box-sizing: border-box">
+          <img src="../assets/en/screens/calendar.jpg" alt="Joji beta, calendar screen" style="width: 42%; max-width: 200px; border-radius: 28px; border: 6px solid #17302A; transform: rotate(-4deg)">
+          <img src="../assets/en/screens/plan.jpg" alt="Joji beta, plan screen" style="width: 42%; max-width: 200px; border-radius: 28px; border: 6px solid #17302A; transform: rotate(4deg)">
+        </div>
+      </article>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between; background: #17302A; color: #FFFFFF; border-radius: 40px; padding: 48px">
+        <h2 style="margin: 0; font-size: 40px; font-weight: 900; max-width: 620px">Ready to join in?</h2>
+        <div style="display: flex; flex-wrap: wrap; gap: 12px">
+          <a href="https://testflight.apple.com/join/YOUR-CODE" target="_blank" rel="noopener" style="padding: 16px 26px; border-radius: 999px; background: #FFFFFF; color: #17302A; font-weight: 900; font-size: 17px">App Store</a>
+          <button type="button" data-open="android-modal" style="font-family: inherit; cursor: pointer; border: 0; padding: 16px 26px; border-radius: 999px; background: #00C2C0; color: #0E2420; font-weight: 900; font-size: 17px">Google Play</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background: #F4F1E6; color: #17302A; padding: 0 32px 56px">
+    <div style="max-width: 1240px; margin: 0 auto; border-top: 2px solid #D8DDCB; padding-top: 32px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center">
+      <span style="font-weight: 900; font-size: 22px">joji</span>
+      <nav style="display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 16px; font-weight: 700">
+        <a href="mailto:support@joji.ca" style="color: #2F5A44; padding: 10px 0">Support</a>
+        <a href="../privacy/" style="color: #2F5A44; padding: 10px 0">Privacy</a>
+        <a href="../terms/" style="color: #2F5A44; padding: 10px 0">Terms</a>
+        <a href="../child-safety/" style="color: #2F5A44; padding: 10px 0">Child safety</a>
+        <a href="../blog/" style="color: #2F5A44; padding: 10px 0">Blog</a>
+        <a href="../about/" style="color: #2F5A44; padding: 10px 0">About</a>
+        <a href="../fr/blog/" lang="fr" hreflang="fr" style="color: #C2184D; padding: 10px 0">Français</a>
+      </nav>
+      <p style="margin: 0; flex: 1 1 100%; font-size: 14px; color: #47604F">© 2026 Joji. All rights reserved.</p>
+    </div>
+  </footer>
+  <div class="modal" id="android-modal" hidden>
+    <div style="position: fixed; inset: 0; z-index: 50; background: rgba(14,36,32,.6); display: flex; align-items: center; justify-content: center; padding: 24px">
+      <div role="dialog" aria-modal="true" aria-labelledby="android-title" style="position: relative; width: 100%; max-width: 520px; box-sizing: border-box; background: #F4F1E6; color: #17302A; border-radius: 36px; padding: 44px 40px 40px; display: flex; flex-direction: column; gap: 18px; font-family: Nunito, system-ui, sans-serif; box-shadow: 0 30px 80px rgba(0,0,0,.35)">
+        <button type="button" aria-label="Close" data-close style="position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #DDEFD3; cursor: pointer; display: flex; align-items: center; justify-content: center">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#17302A" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+        </button>
+        <div style="width: 56px; height: 56px; border-radius: 18px; background: #2F7A5A; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3l10.5 9L4 21z" fill="#A9D69A"></path><path d="M14.5 12L18 9l3 2-3 3z" fill="#00C2C0"></path></svg></div>
+        <h2 id="android-title" style="margin: 0; font-size: 30px; font-weight: 900">Android users</h2>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3B5446">Joji is in beta, so getting the test app takes one extra step. Your email needs to be on our approved testers list.</p>
+        <p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3B5446">Email <a href="mailto:hello@joji.ca" style="color: #2F7A5A; font-weight: 800">hello@joji.ca</a> with the email address on your Android account, and I’ll send you a link to download the beta.</p>
+        <a href="mailto:hello@joji.ca?subject=Joji%20Android%20beta" style="align-self: flex-start; display: flex; align-items: center; gap: 10px; margin-top: 6px; padding: 16px 26px; border-radius: 999px; background: #17302A; color: #FFFFFF; font-weight: 900; font-size: 17px">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="M4 7l8 6 8-6"></path></svg>Email hello@joji.ca</a>
+      </div>
+    </div>
+  </div>
+  <div class="modal" id="contact-modal" hidden>
+    <div style="position: fixed; inset: 0; z-index: 50; background: rgba(14,36,32,.6); display: flex; align-items: center; justify-content: center; padding: 24px">
+      <div role="dialog" aria-modal="true" aria-labelledby="contact-title" style="position: relative; width: 100%; max-width: 520px; box-sizing: border-box; background: #F4F1E6; color: #17302A; border-radius: 36px; padding: 40px 32px 32px; display: flex; flex-direction: column; gap: 16px; font-family: Nunito, system-ui, sans-serif; box-shadow: 0 30px 80px rgba(0,0,0,.35)">
+        <button type="button" aria-label="Close" data-close style="position: absolute; top: 16px; right: 16px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #DDEFD3; cursor: pointer; display: flex; align-items: center; justify-content: center">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#17302A" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+        <h2 id="contact-title" style="margin: 0; font-size: 30px; font-weight: 900">Get in touch</h2>
+        <p style="margin: 0; font-size: 17px; line-height: 1.55; color: #3B5446">Email us at any of these addresses. Tap one to open your email app, or copy it.</p>
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 14px 18px; border-radius: 18px; background: #FFFFFF">
+            <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+              <span style="font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #2F7A5A">General</span>
+              <a href="mailto:hello@joji.ca" style="font-size: 18px; font-weight: 800; color: #17302A; word-break: break-all">hello@joji.ca</a>
+            </div>
+            <button type="button" data-copy="hello@joji.ca" style="font-family: inherit; cursor: pointer; min-height: 44px; padding: 10px 18px; border-radius: 999px; border: 2px solid #17302A; background: transparent; color: #17302A; font-weight: 800; font-size: 15px">Copy</button>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 14px 18px; border-radius: 18px; background: #FFFFFF">
+            <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+              <span style="font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #2F7A5A">Media inquiries</span>
+              <a href="mailto:inquiries@joji.ca" style="font-size: 18px; font-weight: 800; color: #17302A; word-break: break-all">inquiries@joji.ca</a>
+            </div>
+            <button type="button" data-copy="inquiries@joji.ca" style="font-family: inherit; cursor: pointer; min-height: 44px; padding: 10px 18px; border-radius: 999px; border: 2px solid #17302A; background: transparent; color: #17302A; font-weight: 800; font-size: 15px">Copy</button>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 14px 18px; border-radius: 18px; background: #FFFFFF">
+            <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+              <span style="font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #2F7A5A">Feedback</span>
+              <a href="mailto:feedback@joji.ca" style="font-size: 18px; font-weight: 800; color: #17302A; word-break: break-all">feedback@joji.ca</a>
+            </div>
+            <button type="button" data-copy="feedback@joji.ca" style="font-family: inherit; cursor: pointer; min-height: 44px; padding: 10px 18px; border-radius: 999px; border: 2px solid #17302A; background: transparent; color: #17302A; font-weight: 800; font-size: 15px">Copy</button>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; padding: 14px 18px; border-radius: 18px; background: #FFFFFF">
+            <div style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+              <span style="font-size: 13px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #2F7A5A">Support</span>
+              <a href="mailto:support@joji.ca" style="font-size: 18px; font-weight: 800; color: #17302A; word-break: break-all">support@joji.ca</a>
+            </div>
+            <button type="button" data-copy="support@joji.ca" style="font-family: inherit; cursor: pointer; min-height: 44px; padding: 10px 18px; border-radius: 999px; border: 2px solid #17302A; background: transparent; color: #17302A; font-weight: 800; font-size: 15px">Copy</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
