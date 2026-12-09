@@ -45,8 +45,10 @@
     if (copy) {
       var email = copy.getAttribute('data-copy');
       try { navigator.clipboard && navigator.clipboard.writeText(email); } catch (err) {}
-      copy.textContent = 'Copied';
-      setTimeout(function () { copy.textContent = 'Copy'; }, 2000);
+      copy.textContent = (document.documentElement.lang === 'fr') ? 'Copié' : 'Copied';
+      setTimeout(function () {
+        copy.textContent = (document.documentElement.lang === 'fr') ? 'Copier' : 'Copy';
+      }, 2000);
     }
   });
 
