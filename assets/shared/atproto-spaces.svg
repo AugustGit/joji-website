@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="AT Protocol Spaces illustration">
-  <rect width="1600" height="900" fill="#17302A"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1600" role="img" aria-label="AT Protocol Spaces illustration">
+  <rect width="1600" height="1600" fill="#17302A"/>
   <g opacity="0.72">
-    <circle cx="800" cy="360" r="260" fill="#2F7A5A"/>
-    <circle cx="585" cy="520" r="260" fill="#77AFC6"/>
-    <circle cx="1015" cy="520" r="260" fill="#D4B45E"/>
-    <circle cx="690" cy="720" r="260" fill="#D8A5F0"/>
-    <circle cx="910" cy="720" r="260" fill="#D8A066"/>
+    <circle cx="800" cy="520" r="360" fill="#2F7A5A"/>
+    <circle cx="520" cy="790" r="360" fill="#77AFC6"/>
+    <circle cx="1080" cy="790" r="360" fill="#D4B45E"/>
+    <circle cx="650" cy="1120" r="360" fill="#D8A5F0"/>
+    <circle cx="950" cy="1120" r="360" fill="#D8A066"/>
   </g>
-  <circle cx="800" cy="590" r="250" fill="#17302A"/>
-  <text x="800" y="720" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="430" font-weight="900" fill="#FFFFFF">@</text>
+  <circle cx="800" cy="900" r="310" fill="#17302A"/>
+  <text x="800" y="1010" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-size="500" font-weight="900" fill="#FFFFFF">@</text>
 </svg>
