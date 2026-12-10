@@ -15,22 +15,26 @@
 <script src="../assets/js/site.js" defer></script>
 </head>
 <body>
-<div style="font-family: Nunito, system-ui, sans-serif; color: #F4F8EF; background: #17302A; min-height: 100vh; overflow: hidden">
-  <header style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div class="blog-page" style="font-family: Nunito, system-ui, sans-serif; color: #F4F8EF; background: #17302A; min-height: 100vh; overflow: hidden">
+  <header class="home-header" style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
     <a href="../" style="display: flex; align-items: center; gap: 12px; color: #FFFFFF; font-weight: 900; font-size: 28px">
       <img src="../assets/shared/joji-star.png" alt="" style="width: 40px; height: 40px">
       joji
     </a>
-    <nav style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+    <nav class="home-nav" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
       <a href="../about/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">About</a>
       <a href="../howto/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">How it works</a>
       <a href="../blog/" aria-current="page" style="padding: 12px 18px; border-radius: 999px; font-weight: 800; font-size: 16px; background: #2F5A44; color: #FFFFFF">Blog</a>
       <a href="../fr/blog/" lang="fr" hreflang="fr" style="padding: 12px 18px; border-radius: 999px; font-weight: 800; font-size: 16px; color: #FF7A9E">Français</a>
       <a href="mailto:hello@joji.ca" data-contact style="padding: 12px 22px; border-radius: 999px; font-weight: 800; font-size: 16px; background: #00C2C0; color: #0E2420">Contact</a>
     </nav>
+    <a class="home-mobile-language" href="../fr/blog/" lang="fr" hreflang="fr">FR</a>
+    <button class="home-menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path class="menu-icon-open" d="M4 7h16M4 12h16M4 17h16"></path><path class="menu-icon-close" d="M6 6l12 12M18 6L6 18"></path></svg>
+    </button>
   </header>
 
-  <section style="max-width: 1240px; margin: 0 auto; padding: 48px 32px 80px; position: relative; display: flex; flex-direction: column; gap: 24px">
+  <section class="blog-index-hero" style="max-width: 1240px; margin: 0 auto; padding: 48px 32px 80px; position: relative; display: flex; flex-direction: column; gap: 24px">
     <div class="joy-badge" aria-hidden="true" style="position: absolute; right: 80px; top: 10px; width: 320px; height: 320px; border-radius: 50%; background: #2F5A44">
       <svg class="spin" width="320" height="320" viewBox="0 0 200 200" style="position: absolute; inset: 0"><defs><path id="joyring" d="M100 100 m-78 0 a78 78 0 1 1 156 0 a78 78 0 1 1 -156 0"/></defs><text font-family="Nunito, sans-serif" font-weight="900" font-size="14.5" fill="#A9D69A"><textPath href="#joyring" textLength="490" lengthAdjust="spacing">JOY OF JOINING IN  ·  JOY OF JOINING IN  ·  </textPath></text></svg>
       <img src="../assets/shared/joji-star.png" alt="" style="position: absolute; left: 50%; top: 50%; width: 120px; height: 120px; margin: -60px 0 0 -60px">
@@ -40,7 +44,7 @@
     <p style="position: relative; margin: 0; font-size: 21px; line-height: 1.55; color: #CFE0C7; max-width: 600px">What we’re learning as we build, and where Joji is headed next.</p>
   </section>
 
-  <section style="background: #F4F1E6; color: #17302A; border-radius: 56px 56px 0 0; padding: 96px 32px">
+  <section class="blog-index-content" style="background: #F4F1E6; color: #17302A; border-radius: 56px 56px 0 0; padding: 96px 32px">
     <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px">
 
       <article style="display: flex; flex-wrap: wrap; background: #FFFFFF; border-radius: 40px; overflow: hidden">
