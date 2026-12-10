@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Joji · Faites des plans. Rencontrez-vous. Déconnectez heureux.</title>
+<title>Joji · Faites des plans. Retrouvez-vous. Déconnectez heureux.</title>
 <meta name="description" content="Joji est une application sociale ancrée dans une technologie humaine qui vous aide à passer moins de temps en ligne et plus de temps ensemble.">
 <link rel="icon" type="image/png" href="../assets/shared/joji-star.png">
 <link rel="alternate" hreflang="en" href="https://www.joji.ca/">
@@ -15,23 +15,27 @@
 <script src="../assets/js/site.js" defer></script>
 </head>
 <body>
-<div style="font-family: Nunito, system-ui, sans-serif; color: #F4F8EF; background: #17302A; min-height: 100vh; overflow: hidden">
-  <header style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div class="home-page" style="font-family: Nunito, system-ui, sans-serif; color: #F4F8EF; background: #17302A; min-height: 100vh; overflow: hidden">
+  <header class="home-header" style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
     <a href="./" style="display: flex; align-items: center; gap: 12px; color: #FFFFFF; font-weight: 900; font-size: 28px"><img src="../assets/shared/joji-star.png" alt="" style="width: 40px; height: 40px">joji</a>
-    <nav style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+    <nav class="home-nav" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
       <a href="about/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">À propos</a>
       <a href="howto/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">Comment ça marche</a>
       <a href="blog/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">Blog</a>
       <a href="../" lang="en" hreflang="en" style="padding: 12px 18px; border-radius: 999px; font-weight: 800; font-size: 16px; color: #FF7A9E">English</a>
       <a href="mailto:hello@joji.ca" data-contact style="padding: 12px 22px; border-radius: 999px; font-weight: 800; font-size: 16px; background: #00C2C0; color: #0E2420">Nous joindre</a>
     </nav>
+    <a class="home-mobile-language" href="../" lang="en" hreflang="en">EN</a>
+    <button class="home-menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Ouvrir le menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path class="menu-icon-open" d="M4 7h16M4 12h16M4 17h16"></path><path class="menu-icon-close" d="M6 6l12 12M18 6L6 18"></path></svg>
+    </button>
   </header>
 
   <section style="max-width: 1240px; margin: 0 auto; padding: 48px 32px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px; position: relative">
     <div class="br" style="position: absolute; right: 40px; top: 20px; width: 560px; height: 560px; border-radius: 50%; background: #2F5A44"></div>
     <div style="flex: 1 1 480px; min-width: 0; position: relative; display: flex; flex-direction: column; gap: 28px">
       <span style="align-self: flex-start; padding: 8px 16px; border-radius: 999px; background: #244A3B; color: #A9D69A; font-weight: 800; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">Joji : la joie de se joindre aux autres</span>
-      <h1 style="margin: 0; font-size: 68px; line-height: 1; font-weight: 900; letter-spacing: -.02em">Faites des plans.<br><span style="color: #A9D69A">Rencontrez-vous.</span><br>Déconnectez heureux.</h1>
+      <h1 style="margin: 0; font-size: 68px; line-height: 1; font-weight: 900; letter-spacing: -.02em">Faites des plans.<br><span style="color: #A9D69A">Retrouvez-vous.</span><br>Déconnectez heureux.</h1>
       <p style="margin: 0; font-size: 21px; line-height: 1.55; color: #CFE0C7; max-width: 520px">Joji est une application sociale ancrée dans une technologie humaine qui vous aide à passer moins de temps en ligne et plus de temps ensemble. Partagez vos plans et voyez qui dans votre cercle veut se joindre à vous.</p>
       <div style="display: flex; flex-wrap: wrap; gap: 14px">
         <a class="pill" href="https://testflight.apple.com/join/Y7wWgQgU" target="_blank" rel="noopener" style="display: flex; align-items: center; gap: 12px; padding: 14px 24px; border-radius: 18px; background: #FFFFFF; color: #17302A; transition: transform .25s">

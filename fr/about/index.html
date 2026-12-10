@@ -15,16 +15,20 @@
 <script src="../../assets/js/site.js" defer></script>
 </head>
 <body>
-<div style="font-family: Nunito, system-ui, sans-serif; color: #F4F8EF; background: #17302A; overflow: hidden">
-  <header style="position: relative; z-index: 2; max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div class="about-page" style="font-family: Nunito, system-ui, sans-serif; color: #F4F8EF; background: #17302A; overflow: hidden">
+  <header class="home-header" style="position: relative; z-index: 2; max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
     <a href="../" style="display: flex; align-items: center; gap: 12px; color: #FFFFFF; font-weight: 900; font-size: 28px"><img src="../../assets/shared/joji-star.png" alt="" style="width: 40px; height: 40px">joji</a>
-    <nav style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+    <nav class="home-nav" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
       <a href="./" aria-current="page" style="padding: 12px 18px; border-radius: 999px; font-weight: 800; font-size: 16px; background: #2F5A44; color: #FFFFFF">À propos</a>
       <a href="../howto/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">Comment ça marche</a>
       <a href="../blog/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">Blog</a>
       <a href="../../about/" lang="en" hreflang="en" style="padding: 12px 18px; border-radius: 999px; font-weight: 800; font-size: 16px; color: #FF7A9E">English</a>
       <a href="mailto:hello@joji.ca" data-contact style="padding: 12px 22px; border-radius: 999px; font-weight: 800; font-size: 16px; background: #00C2C0; color: #0E2420">Nous joindre</a>
     </nav>
+    <a class="home-mobile-language" href="../../about/" lang="en" hreflang="en">EN</a>
+    <button class="home-menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Ouvrir le menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path class="menu-icon-open" d="M4 7h16M4 12h16M4 17h16"></path><path class="menu-icon-close" d="M6 6l12 12M18 6L6 18"></path></svg>
+    </button>
   </header>
 
   <section style="max-width: 1240px; margin: 0 auto; padding: 56px 32px 88px; position: relative; display: flex; flex-direction: column; gap: 28px">
