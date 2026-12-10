@@ -15,19 +15,23 @@
 <script src="../assets/js/site.js" defer></script>
 </head>
 <body>
-<div style="font-family: Nunito, system-ui, sans-serif; color: #F4F8EF; background: #17302A; overflow: hidden">
-  <header style="position: relative; z-index: 2; max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div class="about-page" style="font-family: Nunito, system-ui, sans-serif; color: #F4F8EF; background: #17302A; overflow: hidden">
+  <header class="home-header" style="position: relative; z-index: 2; max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
     <a href="../" style="display: flex; align-items: center; gap: 12px; color: #FFFFFF; font-weight: 900; font-size: 28px">
       <img src="../assets/shared/joji-star.png" alt="" style="width: 40px; height: 40px">
       joji
     </a>
-    <nav style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+    <nav class="home-nav" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
       <a href="../about/" aria-current="page" style="padding: 12px 18px; border-radius: 999px; font-weight: 800; font-size: 16px; background: #2F5A44; color: #FFFFFF">About</a>
       <a href="../howto/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">How it works</a>
       <a href="../blog/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">Blog</a>
       <a href="../fr/about/" lang="fr" hreflang="fr" style="padding: 12px 18px; border-radius: 999px; font-weight: 800; font-size: 16px; color: #FF7A9E">Français</a>
       <a href="mailto:hello@joji.ca" data-contact style="padding: 12px 22px; border-radius: 999px; font-weight: 800; font-size: 16px; background: #00C2C0; color: #0E2420">Contact</a>
     </nav>
+    <a class="home-mobile-language" href="../fr/about/" lang="fr" hreflang="fr">FR</a>
+    <button class="home-menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path class="menu-icon-open" d="M4 7h16M4 12h16M4 17h16"></path><path class="menu-icon-close" d="M6 6l12 12M18 6L6 18"></path></svg>
+    </button>
   </header>
 
   <section style="max-width: 1240px; margin: 0 auto; padding: 56px 32px 88px; position: relative; display: flex; flex-direction: column; gap: 28px">
@@ -42,7 +46,7 @@
     </div>
     <div class="bob3 about-hero-deco" style="position: absolute; right: 230px; top: 290px; background: #F0386B; color: #FFFFFF; border-radius: 999px; padding: 12px 20px; font-weight: 800; font-size: 16px; box-shadow: 0 14px 30px rgba(0,0,0,.25)">+ Emilie is going</div>
     <span style="position: relative; align-self: flex-start; padding: 8px 16px; border-radius: 999px; background: #244A3B; color: #A9D69A; font-weight: 800; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">About Joji</span>
-    <h1 style="position: relative; margin: 0; font-size: 72px; line-height: 1.02; font-weight: 900; letter-spacing: -.02em; max-width: 860px">Connecting you&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br><span style="color: rgb(169, 214, 154)">in real life</span></h1>
+    <h1 style="position: relative; margin: 0; font-size: 72px; line-height: 1.02; font-weight: 900; letter-spacing: -.02em; max-width: 860px"><span class="about-heading-desktop">Connecting you&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <br><span style="color: rgb(169, 214, 154)">in real life</span></span><span class="about-heading-mobile">Connecting you<br><span style="color: rgb(169, 214, 154)">in real life</span></span></h1>
     <p style="position: relative; margin: 0; font-size: 21px; line-height: 1.55; color: #CFE0C7; max-width: 640px">Joji is a humane-tech social app for people who are tired of toxic feeds. You stay in control of your data and your attention.</p>
   </section>
 
