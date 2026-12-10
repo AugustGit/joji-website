@@ -14,13 +14,13 @@
 </head>
 
 <body>
-    <div style="font-family:Nunito,system-ui,sans-serif;background:#17302A;color:#F4F8EF;min-height:100vh;overflow:hidden">
+    <div class="blog-page" style="font-family:Nunito,system-ui,sans-serif;background:#17302A;color:#F4F8EF;min-height:100vh;overflow:hidden">
         <header
-            style="max-width:1240px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+            class="home-header" style="max-width:1240px;margin:0 auto;padding:28px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
             <a href="../../../"
                 style="display:flex;align-items:center;gap:12px;color:#FFFFFF;font-weight:900;font-size:28px"><img
                     src="../../../assets/shared/joji-star.png" alt="" style="width:40px;height:40px">joji</a>
-            <nav style="display:flex;flex-wrap:wrap;gap:8px">
+            <nav class="home-nav" style="display:flex;flex-wrap:wrap;gap:8px">
                 <a href="../../../fr/about/"
                     style="padding:12px 18px;border-radius:999px;font-weight:700">À propos</a>
                 <a href="../../../fr/howto/"
@@ -30,10 +30,14 @@
                 <a href="../../../blog/what-our-beta-testers-taught-us/" lang="en" hreflang="en"
                     style="padding:12px 18px;border-radius:999px;font-weight:800;color:#FF7A9E">English</a>
             </nav>
+            <a class="home-mobile-language" href="../../../blog/what-our-beta-testers-taught-us/" lang="en" hreflang="en">EN</a>
+            <button class="home-menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Ouvrir le menu">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path class="menu-icon-open" d="M4 7h16M4 12h16M4 17h16"></path><path class="menu-icon-close" d="M6 6l12 12M18 6L6 18"></path></svg>
+            </button>
         </header>
 
         <section
-            style="max-width:860px;margin:0 auto;padding:32px 32px 64px;display:flex;flex-direction:column;gap:22px">
+            class="blog-post-hero" style="max-width:860px;margin:0 auto;padding:32px 32px 64px;display:flex;flex-direction:column;gap:22px">
             <a href="../" style="align-self:flex-start;color:#A9D69A;font-weight:800">← Tous les articles</a>
             <div>
                 <span
@@ -49,7 +53,7 @@
         </section>
 
         <section
-            style="background:#F4F1E6;color:#17302A;border-radius:56px 56px 0 0;padding:72px 32px 96px">
+            class="blog-post-content" style="background:#F4F1E6;color:#17302A;border-radius:56px 56px 0 0;padding:72px 32px 96px">
             <div style="max-width:1240px;margin:0 auto;display:flex;flex-direction:column;gap:56px">
                 <div
                     style="width:100%;border-radius:40px;background:#DDEFD3;display:flex;align-items:center;justify-content:center;gap:32px;padding:48px 24px">
