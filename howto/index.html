@@ -15,22 +15,26 @@
 <script src="../assets/js/site.js" defer></script>
 </head>
 <body>
-<div style="font-family: Nunito, system-ui, sans-serif; color: #F4F8EF; background: #17302A; min-height: 100vh; overflow: hidden">
-  <header style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div class="howto-page" style="font-family: Nunito, system-ui, sans-serif; color: #F4F8EF; background: #17302A; min-height: 100vh; overflow: hidden">
+  <header class="home-header" style="max-width: 1240px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
     <a href="../" style="display: flex; align-items: center; gap: 12px; color: #FFFFFF; font-weight: 900; font-size: 28px">
       <img src="../assets/shared/joji-star.png" alt="" style="width: 40px; height: 40px">
       joji
     </a>
-    <nav style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
+    <nav class="home-nav" style="display: flex; flex-wrap: wrap; gap: 8px; align-items: center">
       <a href="../about/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">About</a>
       <a href="../howto/" aria-current="page" style="padding: 12px 18px; border-radius: 999px; font-weight: 800; font-size: 16px; background: #2F5A44; color: #FFFFFF">How it works</a>
       <a href="../blog/" style="padding: 12px 18px; border-radius: 999px; font-weight: 700; font-size: 16px">Blog</a>
       <a href="../fr/howto/" lang="fr" hreflang="fr" style="padding: 12px 18px; border-radius: 999px; font-weight: 800; font-size: 16px; color: #FF7A9E">Français</a>
       <a href="mailto:hello@joji.ca" data-contact style="padding: 12px 22px; border-radius: 999px; font-weight: 800; font-size: 16px; background: #00C2C0; color: #0E2420">Contact</a>
     </nav>
+    <a class="home-mobile-language" href="../fr/howto/" lang="fr" hreflang="fr">FR</a>
+    <button class="home-menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-label="Open menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path class="menu-icon-open" d="M4 7h16M4 12h16M4 17h16"></path><path class="menu-icon-close" d="M6 6l12 12M18 6L6 18"></path></svg>
+    </button>
   </header>
 
-  <section style="max-width: 1240px; margin: 0 auto; padding: 48px 32px 88px; position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
+  <section class="howto-hero" style="max-width: 1240px; margin: 0 auto; padding: 48px 32px 88px; position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 48px">
     <div class="br" style="position: absolute; right: 40px; top: 0; width: 460px; height: 460px; border-radius: 50%; background: #2F5A44"></div>
     <div style="flex: 1 1 520px; min-width: 0; position: relative; display: flex; flex-direction: column; gap: 24px">
       <span style="align-self: flex-start; padding: 8px 16px; border-radius: 999px; background: #244A3B; color: #A9D69A; font-weight: 800; font-size: 14px; letter-spacing: .06em; text-transform: uppercase">How it works</span>
@@ -43,16 +47,16 @@
         <a href="#step-4" style="padding: 10px 16px; border-radius: 999px; background: #244A3B; color: #CFE6C2; font-weight: 800; font-size: 15px">4 · Log off</a>
       </div>
     </div>
-    <div style="flex: 1 1 380px; min-width: 0; height: 520px; position: relative; display: flex; justify-content: center">
-      <img class="fa" src="../assets/en/screens/calendar.jpg" alt="Joji activity calendar" style="position: relative; width: 240px; align-self: flex-start; border-radius: 34px; border: 8px solid #0E2420; box-shadow: 0 30px 60px rgba(0,0,0,.35)">
-      <div class="bob2" style="position: absolute; left: 0; top: 330px; background: #F4F1E6; color: #17302A; border-radius: 22px; padding: 14px 18px; box-shadow: 0 14px 30px rgba(0,0,0,.25); display: flex; flex-direction: column; gap: 4px">
+    <div class="howto-hero-art" style="flex: 1 1 380px; min-width: 0; height: 520px; position: relative; display: flex; justify-content: center">
+      <img class="fa howto-hero-screen" src="../assets/en/screens/calendar.jpg" alt="Joji activity calendar" style="position: relative; width: 240px; align-self: flex-start; border-radius: 34px; border: 8px solid #0E2420; box-shadow: 0 30px 60px rgba(0,0,0,.35)">
+      <div class="bob2 howto-hero-note" style="position: absolute; left: 0; top: 330px; background: #F4F1E6; color: #17302A; border-radius: 22px; padding: 14px 18px; box-shadow: 0 14px 30px rgba(0,0,0,.25); display: flex; flex-direction: column; gap: 4px">
         <span style="font-weight: 900; font-size: 17px">I’m going to this concert</span>
         <span style="font-size: 14px; color: #47604F">Who’s in?</span>
       </div>
     </div>
   </section>
 
-  <section style="background: #F4F1E6; color: #17302A; border-radius: 56px 56px 0 0; padding: 96px 32px">
+  <section class="howto-content" style="background: #F4F1E6; color: #17302A; border-radius: 56px 56px 0 0; padding: 96px 32px">
     <div style="max-width: 1240px; margin: 0 auto; display: flex; flex-direction: column; gap: 96px">
 
       <div id="step-1" style="display: flex; flex-wrap: wrap; gap: 48px 64px; align-items: center">
