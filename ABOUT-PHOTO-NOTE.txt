@@ -1,0 +1,3 @@
+About page photo update
+
+The community photo is used on the English and French About pages. It appears on desktop and mobile, with the mobile layout using a portrait crop.
