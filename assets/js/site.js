@@ -17,6 +17,28 @@
   }
 
   document.addEventListener('click', function (e) {
+    var menuToggle = e.target.closest('[data-menu-toggle]');
+    if (menuToggle) {
+      var menu = menuToggle.parentElement.querySelector('.home-nav');
+      if (!menu) return;
+      var isOpen = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+      menuToggle.setAttribute('aria-label', document.documentElement.lang === 'fr'
+        ? (isOpen ? 'Ouvrir le menu' : 'Fermer le menu')
+        : (isOpen ? 'Open menu' : 'Close menu'));
+      menu.classList.toggle('is-open', !isOpen);
+      return;
+    }
+
+    if (e.target.closest('.home-nav a')) {
+      var openMenu = document.querySelector('.home-menu-toggle[aria-expanded="true"]');
+      if (openMenu) {
+        openMenu.setAttribute('aria-expanded', 'false');
+        openMenu.setAttribute('aria-label', document.documentElement.lang === 'fr' ? 'Ouvrir le menu' : 'Open menu');
+        openMenu.parentElement.querySelector('.home-nav').classList.remove('is-open');
+      }
+    }
+
     var open = e.target.closest('[data-open]');
     if (open) { e.preventDefault(); openModal(open.getAttribute('data-open')); return; }
 
