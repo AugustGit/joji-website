@@ -17,6 +17,7 @@ blog/exploring-at-protocol-spaces/  Post (full text coming soon)
 blog/what-our-beta-testers-taught-us/  Post (full text coming soon)
 assets/css/site.css                 Shared basics + all animations
 assets/js/site.js                   Popups, Contact fallback, copy buttons
+assets/fonts/                       Self-hosted Nunito + Dancing Script (woff2) and their OFL licenses
 assets/shared/                      Images used in every language (logo, partner logos)
 assets/en/screens/                  App screenshots for the English site
 assets/fr/screens/                  App screenshots for the French site
@@ -46,7 +47,9 @@ The site is bilingual. The app is already in French and English.
 
 ## Design system (Forest)
 
-Font: **Nunito** (400, 600, 800, 900) from Google Fonts.
+Font: **Nunito** (400, 600, 800, 900).
+
+Fonts are **self-hosted** in `assets/fonts/` (woff2, Latin and Latin Extended subsets, with each font's OFL license) and declared with `@font-face` at the top of `assets/css/site.css`. Pages do not load anything from Google Fonts. **Don't add any third-party request** (fonts, scripts, analytics, embeds, CDNs) without checking with Austin first.
 
 | Use | Colour |
 |---|---|
@@ -61,6 +64,11 @@ Font: **Nunito** (400, 600, 800, 900) from Google Fonts.
 | Body text on cream | `#17302A`, muted `#47604F` |
 
 Shapes: big rounded corners (cards 24–40px, sections 56px top corners, pills 999px). Motion: soft floating/bobbing chips, breathing circle, endless ticker, rotating "Joy of Joining In" badge. All animations respect `prefers-reduced-motion`.
+
+Hero accent line (home page h1, "get together."):
+- Uses **Dancing Script** Bold (700), self-hosted like Nunito. It is drawn as inline SVG text so it can have a gradient plus a rounded outline (stroke-width 3.75, round joins and caps, `paint-order="stroke"`). The SVG is sized in em, so it scales with the h1 font size.
+- "get" is solid yellow `#F4B531`. "together." is a gradient from `#EC5168` to `#F07A3C`. A soft yellow underline `#F6D36A` sits under "together".
+- For the French homepage, reuse the same SVG and change only the words. Adjust the viewBox width, the gradient x1/x2 and the underline path to fit the new text length.
 
 Layout and colour are written inline on each element (that is how the canvas exported them). Keep new markup consistent with the neighbours. Move repeated styles into `site.css` classes when you touch a section.
 
