@@ -62,6 +62,11 @@ Font: **Nunito** (400, 600, 800, 900) from Google Fonts.
 
 Shapes: big rounded corners (cards 24–40px, sections 56px top corners, pills 999px). Motion: soft floating/bobbing chips, breathing circle, endless ticker, rotating "Joy of Joining In" badge. All animations respect `prefers-reduced-motion`.
 
+Hero accent line (home page h1, "get together."):
+- Uses **Dancing Script** Bold (700), loaded from Google Fonts on the home page only. It is drawn as inline SVG text so it can have a gradient plus a rounded outline (stroke-width 3.75, round joins and caps, `paint-order="stroke"`). The SVG is sized in em, so it scales with the h1 font size.
+- "get" is solid yellow `#F4B531`. "together." is a gradient from `#EC5168` to `#F07A3C`. A soft yellow underline `#F6D36A` sits under "together".
+- For the French homepage, reuse the same SVG and change only the words. Adjust the viewBox width, the gradient x1/x2 and the underline path to fit the new text length.
+
 Layout and colour are written inline on each element (that is how the canvas exported them). Keep new markup consistent with the neighbours. Move repeated styles into `site.css` classes when you touch a section.
 
 Every page has: the same header (logo, About, How it works, Blog, Français, Contact), the "Ready to join in?" bubble before the footer, and the footer with Support, Privacy, Terms, Child safety, Blog, About, Partners, Français and `© 2026 Joji. All rights reserved.` Keep this on any new page.
