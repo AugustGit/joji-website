@@ -241,7 +241,7 @@ details[open] .chev{transform:rotate(180deg)}
   .howto-content #step-2>div:first-child>div>span:first-child{font-size:16px!important}
   .howto-content #step-4>div:first-child{flex:initial!important}
   .howto-content #step-4>div:last-child{flex:initial!important}
-  .howto-content #step-4 img{width:min(230px, 85%)!important;border-radius:28px!important;border-width:6px!important}
+  .howto-content .meetup-photo{max-width:100%!important;border-radius:28px 28px 28px 80px!important}
   .howto-content #step-3{padding:28px 22px!important;border-radius:28px!important}
   .howto-content #step-3>div:last-child>div{max-width:100%;box-sizing:border-box;padding:14px 16px!important}
   .howto-content #step-3>div:last-child>div span:first-child{font-size:15px!important}
