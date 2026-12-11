@@ -15,14 +15,12 @@ body{margin:0;background:#17302A}
 
 /* Hero headline accents, matching the home page "get together" line.
    .hero-yellow: solid yellow italic word ("get", "in").
-   .hero-grad: pink-to-orange gradient italic, with the soft yellow curved underline.
-   .hero-grad-soft: yellow-to-pink gradient italic, no underline. */
-.hero-yellow,.hero-grad,.hero-grad-soft{font-style:italic}
+   .hero-grad: pink-to-orange gradient italic, with the soft yellow underline. */
+.hero-yellow,.hero-grad{font-style:italic}
 .hero-yellow{color:#F4B531}
-.hero-grad,.hero-grad-soft{-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;padding-right:.08em;margin-right:-.08em}
+.hero-grad{-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;padding-right:.08em;margin-right:-.08em}
 .hero-grad{position:relative;display:inline-block;background-image:linear-gradient(90deg,#EC5168,#E9545F 45%,#F07A3C)}
 .hero-grad::after{content:"";position:absolute;left:.04em;right:.06em;bottom:-.12em;height:.06em;border-radius:999px;background:#F6D36A;opacity:.9;pointer-events:none}
-.hero-grad-soft{background-image:linear-gradient(90deg,#F4B531,#EC5168)}
 a{color:#CFE6C2;text-decoration:none}
 a:hover{color:#FFFFFF}
 
@@ -44,7 +42,7 @@ a:hover{color:#FFFFFF}
 .marq-short{animation-duration:60s}
 
 /* Rotating "Joy of Joining In" badge on the blog */
-@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spin{to{transform:rotate(-360deg)}}
 .spin{animation:spin 24s linear infinite}
 
 .pill{transition:transform .25s}
