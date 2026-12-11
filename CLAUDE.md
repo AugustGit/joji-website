@@ -17,7 +17,7 @@ blog/exploring-at-protocol-spaces/  Post (full text coming soon)
 blog/what-our-beta-testers-taught-us/  Post (full text coming soon)
 assets/css/site.css                 Shared basics + all animations
 assets/js/site.js                   Popups, Contact fallback, copy buttons
-assets/fonts/                       Self-hosted Nunito + Dancing Script (woff2) and their OFL licenses
+assets/fonts/                       Self-hosted Nunito + Sriracha (woff2) and their OFL licenses
 assets/shared/                      Images used in every language (logo, partner logos)
 assets/en/screens/                  App screenshots for the English site
 assets/fr/screens/                  App screenshots for the French site
@@ -65,10 +65,12 @@ Fonts are **self-hosted** in `assets/fonts/` (woff2, Latin and Latin Extended su
 
 Shapes: big rounded corners (cards 24–40px, sections 56px top corners, pills 999px). Motion: soft floating/bobbing chips, breathing circle, endless ticker, rotating "Joy of Joining In" badge. All animations respect `prefers-reduced-motion`.
 
-Hero accent line (home page h1, "get together."):
-- Uses **Dancing Script** Bold (700), self-hosted like Nunito. It is drawn as inline SVG text so it can have a gradient plus a rounded outline (stroke-width 3.75, round joins and caps, `paint-order="stroke"`). The SVG is sized in em, so it scales with the h1 font size.
-- "get" is solid yellow `#F4B531`. "together." is a gradient from `#EC5168` to `#F07A3C`. A soft yellow underline `#F6D36A` sits under "together".
-- For the French homepage, reuse the same SVG and change only the words. Adjust the viewBox width, the gradient x1/x2 and the underline path to fit the new text length.
+Hero accent line (home page h1, "Get together."):
+- Uses **Sriracha** (400, its only weight), self-hosted like Nunito. It is drawn as inline SVG text so it can have a gradient plus a thin rounded outline (stroke-width 1.5, round joins and caps, `paint-order="stroke"`).
+- The SVG is sized in em with 1 viewBox unit = 0.01em and font-size 100, so the letters are the same size as the Nunito lines around it and scale with the h1 on desktop and mobile. Don't stretch it with `preserveAspectRatio="none"`.
+- "Get" is solid yellow `#F4B531`. "together." is a gradient from `#EC5168` to `#F07A3C`. A soft yellow underline `#F6D36A` sits under "together".
+- Three small yellow sparkle lines (`#F6D36A`, round caps) sit at the bottom-left of the "G" and three at the top-right of "together.".
+- For the French homepage, reuse the same SVG and change only the words. Adjust the viewBox width (and the em width to match), the gradient x1/x2, the underline path and the sparkle positions to fit the new text length.
 
 Layout and colour are written inline on each element (that is how the canvas exported them). Keep new markup consistent with the neighbours. Move repeated styles into `site.css` classes when you touch a section.
 
