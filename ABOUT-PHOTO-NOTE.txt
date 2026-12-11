@@ -2,4 +2,6 @@ About page photo update
 
 The About pages (English and French) use the running photo, assets/shared/about-friends-running.jpg (a 1600px web copy of an iStock photo; the full-size original is not in the repo). It appears on desktop and mobile, with the mobile layout using a portrait crop.
 
-The earlier community photo, assets/shared/about-community.png, is now on the home pages (English and French), beside "Joji stands for the Joy of Joining In", where the green "Joy of Joining In" tab used to be.
+The home pages (English and French) show two photos on either side of "Joji stands for the Joy of Joining In": the concert photo assets/shared/home-concert-friends.jpg on the left and the board game photo assets/shared/home-board-games.jpg on the right (both 1600px web copies of iStock photos).
+
+The earlier community photo, assets/shared/about-community.png, is no longer used on any page.
