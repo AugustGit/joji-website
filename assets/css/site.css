@@ -96,19 +96,11 @@ details[open] .chev{transform:rotate(180deg)}
   .home-page>section:nth-of-type(1) .br{right:-90px!important;top:330px!important;width:340px!important;height:340px!important}
 
   .home-page>section:nth-of-type(2){border-radius:36px 36px 0 0!important;padding:36px 20px 0!important}
-  .home-page .home-joy-grid{display:flex!important;flex-direction:column;align-items:stretch!important;gap:24px!important}
-  .home-page .home-real-heading{font-size:30px!important;line-height:1.1;margin-top:0!important}
-  .home-page .home-joy-concert>img{border-radius:28px 28px 28px 80px!important}
-  .home-page .home-joy-game>img{border-radius:28px 80px 28px 28px!important}
-  .home-page .home-joy-text{gap:12px!important}
-  .home-page .home-joy-text p{font-size:16px!important}
   .home-page>section:nth-of-type(3){padding:16px 0!important}
   .home-page>section:nth-of-type(3) .marq{gap:28px!important;padding-right:28px!important;font-size:22px!important}
 
   .home-page>section:nth-of-type(4){padding:40px 20px 56px!important}
   .home-page>section:nth-of-type(4)>div{gap:32px!important}
-  .home-page .home-ticker{padding:16px 0!important}
-  .home-page .home-ticker .marq{gap:28px!important;padding-right:28px!important;font-size:22px!important}
   .home-page>section:nth-of-type(4)>div>div:nth-child(2){grid-template-columns:minmax(0,1fr)!important;gap:12px!important}
   .home-page>section:nth-of-type(4)>div>div:nth-child(2)>div{padding:22px!important;border-radius:24px!important;flex-direction:row!important;align-items:flex-start!important;gap:16px!important}
   .home-page>section:nth-of-type(4)>div>div:nth-child(2)>div>div:first-child{flex:none!important;width:48px!important;height:48px!important;border-radius:16px!important}
@@ -336,6 +328,22 @@ details[open] .chev{transform:rotate(180deg)}
   .home-page>section:nth-of-type(1) .br{right:-90px!important;width:340px!important;height:340px!important}
   .joy-badge{display:none!important}
   .about-hero-deco{display:none!important}
+}
+
+/* Home: photo-and-text block stacks, and the "What Joji leaves out" ticker shrinks, on phones and small tablets */
+@media (max-width: 860px){
+  .home-page .home-joy-grid{display:flex!important;flex-direction:column;align-items:stretch!important;gap:24px!important}
+  .home-page .home-real-heading{font-size:40px!important;line-height:1.15;margin-top:0!important}
+  .home-page .home-joy-text p{font-size:20px!important}
+  .home-page .home-ticker{padding:16px 0!important}
+  .home-page .home-ticker .marq{gap:28px!important;padding-right:28px!important;font-size:22px!important}
+}
+@media (max-width: 600px){
+  .home-page .home-real-heading{font-size:30px!important;line-height:1.1}
+  .home-page .home-joy-concert>img{border-radius:28px 28px 28px 80px!important}
+  .home-page .home-joy-game>img{border-radius:28px 80px 28px 28px!important}
+  .home-page .home-joy-text{gap:12px!important}
+  .home-page .home-joy-text p{font-size:16px!important}
 }
 
 @media (max-width: 380px){
