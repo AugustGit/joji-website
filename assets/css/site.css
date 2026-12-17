@@ -339,8 +339,10 @@ details[open] .chev{transform:rotate(180deg)}
   .home-page .home-steps h2{font-size:30px!important}
   .home-page .home-steps-head>a{width:100%;justify-content:center;min-height:52px;box-sizing:border-box}
   .home-page .home-steps-grid{grid-template-columns:minmax(0,1fr)!important;gap:14px!important}
-  .home-page .home-step{padding:22px 20px!important}
-  .home-page .home-step-last{transform:rotate(-1deg)!important}
+  .home-page .home-step,.home-page .home-step-last{display:grid!important;grid-template-columns:30px minmax(0,1fr);column-gap:14px!important;row-gap:4px!important;align-items:start;padding:20px!important;border-radius:20px!important;transform:none!important}
+  .home-page .home-step>span,.home-page .home-step-last>span{grid-row:1 / span 2;font-size:36px!important}
+  .home-page .home-step h3,.home-page .home-step-last h3{font-size:19px!important;padding-top:2px}
+  .home-page .home-step p,.home-page .home-step-last p{grid-column:2;font-size:15px!important}
   .home-page .home-parents-photo>img{border-radius:28px 28px 28px 80px!important}
   .home-page .home-parents-text{gap:12px!important}
   .home-page .home-parents h2{font-size:30px!important}
@@ -359,4 +361,13 @@ details[open] .chev{transform:rotate(180deg)}
 
 @media (min-width: 601px) and (max-width: 1024px) and (orientation: portrait){
   .joy-badge{display:none!important}
+}
+
+/* Home: the four steps sit in one row on wide screens, two by two on tablets, and stack on phones */
+.home-page .home-steps-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width: 600px){
+  .home-page .home-steps-grid{grid-template-columns:minmax(0,1fr)!important}
+}
+@media (min-width: 601px) and (max-width: 1100px){
+  .home-page .home-steps-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
 }
