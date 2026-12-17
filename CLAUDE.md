@@ -28,7 +28,7 @@ All links are relative (`../about/`), so pages also open straight from disk.
 ## Languages (to do)
 
 The site is bilingual. The app is already in French and English.
-- English lives at the root. **French goes in `/fr/`, mirroring the same paths** (`/fr/`, `/fr/about/`, `/fr/howto/`, `/fr/blog/...`). Every English page already links to its `/fr/` twin from the pink "Français" menu link and the footer, and declares `hreflang` alternates in `<head>`.
+- English lives at the root. **French goes in `/fr/`, mirroring the same paths** (`/fr/`, `/fr/about/`, `/fr/howto/`, `/fr/blog/...`). Every English page already links to its `/fr/` twin from the "Français" menu link and the footer, and declares `hreflang` alternates in `<head>`.
 - **Images and video differ by language.** English pages use `assets/en/...`, French pages must use `assets/fr/...`. Logos and partner logos in `assets/shared/` are the same for both.
 - Right now `assets/en/screens/calendar.jpg` and `plan.jpg` are actually **French-language app screenshots** (Calendrier, Participer). Replace them with English screenshots. The French copies in `assets/fr/` are correct.
 - On French pages, the menu link should read "English" and point back to the English twin. Also set `<html lang="fr">` and translate the "Copy"/"Copied" labels in `site.js` (read the page language from `document.documentElement.lang`).
@@ -59,21 +59,28 @@ Fonts are **self-hosted** in `assets/fonts/` (woff2, Latin and Latin Extended su
 | Sage accent (highlighted words, ticker) | `#A9D69A` |
 | Pale green tint | `#DDEFD3` |
 | Cream section background | `#F4F1E6` |
-| Teal (Contact, Google Play, links) | `#00C2C0` (text on it: `#0E2420`) |
-| Pink (hearts, Français link) | `#F0386B`; lighter `#FF7A9E` for pink text on dark green |
+| Teal (a few decorative chips and icons; no longer used for buttons) | `#00C2C0` (text on it: `#0E2420`) |
+| Pink (hearts) | `#F0386B`; lighter `#FF7A9E` for pink text on dark green |
 | Body text on cream | `#17302A`, muted `#47604F` |
 
-Shapes: big rounded corners (cards 24–40px, sections 56px top corners, pills 999px). Motion: soft floating/bobbing chips, breathing circle, endless ticker, rotating "Joy of Joining In" badge. All animations respect `prefers-reduced-motion`.
+Shapes: 24px corners for cards, photos and the video frame on the home page; sections 56px top corners; pills 999px for buttons and tags. Step 4 and the photo pair keep their tilt. Motion: soft floating/bobbing chips, breathing circle, endless ticker, rotating "Joy of Joining In" badge. All animations respect `prefers-reduced-motion`.
 
-Hero headline (home page h1, "Make plans / Log off happy / get together", no punctuation):
-- The last line "get together" is inline SVG so it can have a gradient. It uses the same font as the other lines, **Nunito 900**, in *italic* (self-hosted `nunito-italic-900-*` files), with the h1's letter spacing (-2 units).
+Hero headline (home page h1, "Make plans. / Get together. / Log off happy.", same order as the page title):
+- The middle line "Get together." is inline SVG so it can have a gradient. It uses the same font as the other lines, **Nunito 900**, in *italic* (self-hosted `nunito-italic-900-*` files), with the h1's letter spacing (-2 units).
 - The SVG is sized in em with 1 viewBox unit = 0.01em and font-size 100, so the letters match the lines around it and scale with the h1 on desktop and mobile. Don't stretch it with `preserveAspectRatio="none"`.
-- "get" is solid yellow `#F4B531`. "together" is a gradient from `#EC5168` to `#F07A3C`. A soft yellow underline `#F6D36A` sits under "together".
-- For the French homepage, reuse the same SVG and change only the words. Adjust the viewBox width (and the em width to match), the gradient x1/x2 and the underline path to fit the new text length.
+- "Get" is solid yellow `#F4B531`. "together." is a gradient from `#EC5168` to `#F07A3C`. A soft yellow underline `#F6D36A` sits under "together".
+- The French homepage uses the same SVG for "Retrouvez-vous." (all gradient, viewBox width 746). Adjust the viewBox width (and the em width to match), the gradient x1/x2 and the underline path to fit the new text length.
 
 Layout and colour are written inline on each element (that is how the canvas exported them). Keep new markup consistent with the neighbours. Move repeated styles into `site.css` classes when you touch a section.
 
-Every page has: the same header (logo, About, How it works, Blog, Français, Contact), the "Ready to join in?" bubble before the footer, and the footer with Support, Privacy, Terms, Child safety, Blog, About, Partners, Français and `© 2026 Joji. All rights reserved.` Keep this on any new page.
+Every page has: the same header (logo, About, How it works, Blog, Français, Contact), the "Ready to join in?" bubble before the footer, and the home page footer (`<footer class="home-footer">`: logo and "The Joy of Joining In." line, then Joji / The fine print / Say hi columns, ending `© 2026 Joji. Now go outside.`). French pages use the French copy of that footer from `fr/index.html`. Keep this on any new page.
+
+Consistency rules (from the "joji.ca consistency pass" review):
+- **Buttons** are pills only, using the `.btn` classes in `site.css`. Filled for the one main action in a section, outline for everything else. Cream on dark green (`btn-fill-cream`, `btn-line-cream`), dark green on orange or cream (`btn-fill-dark`, `btn-line-dark`). `btn-lg` (52px) for downloads, `btn-sm` (44px) for the menu Contact and in-section links like "See the full guide".
+- **Download buttons** say "Get the iPhone beta" and "Join the Android beta" everywhere (French: "Obtenir la bêta iPhone", "Rejoindre la bêta Android"). There is one TestFlight link: `https://testflight.apple.com/join/Y7wWgQgU`.
+- **Menu**: "Français" / "English" is the same cream as the other links. Contact is an outline pill.
+- **Headings**: the yellow word and the yellow underline (`.hero-yellow`, `.hero-grad`) are for page H1s only. A section H2 gets at most one gradient italic phrase (`.sec-grad`), with no underline and no second colour. The orange CTA band heading stays plain.
+- **Eyebrows** are one or two words ("How it works", "Quick look", "For parents", "Privacy").
 
 ## Behaviour (assets/js/site.js)
 
