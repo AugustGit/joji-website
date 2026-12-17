@@ -65,8 +65,8 @@ Fonts are **self-hosted** in `assets/fonts/` (woff2, Latin and Latin Extended su
 
 Shapes: big rounded corners (cards 24–40px, sections 56px top corners, pills 999px). Motion: soft floating/bobbing chips, breathing circle, endless ticker, rotating "Joy of Joining In" badge. All animations respect `prefers-reduced-motion`.
 
-Hero headline (home page h1, "Make plans / get together / Log off happy", no punctuation):
-- The middle line "get together" is inline SVG so it can have a gradient. It uses the same font as the other lines, **Nunito 900**, in *italic* (self-hosted `nunito-italic-900-*` files), with the h1's letter spacing (-2 units).
+Hero headline (home page h1, "Make plans / Log off happy / get together", no punctuation):
+- The last line "get together" is inline SVG so it can have a gradient. It uses the same font as the other lines, **Nunito 900**, in *italic* (self-hosted `nunito-italic-900-*` files), with the h1's letter spacing (-2 units).
 - The SVG is sized in em with 1 viewBox unit = 0.01em and font-size 100, so the letters match the lines around it and scale with the h1 on desktop and mobile. Don't stretch it with `preserveAspectRatio="none"`.
 - "get" is solid yellow `#F4B531`. "together" is a gradient from `#EC5168` to `#F07A3C`. A soft yellow underline `#F6D36A` sits under "together".
 - For the French homepage, reuse the same SVG and change only the words. Adjust the viewBox width (and the em width to match), the gradient x1/x2 and the underline path to fit the new text length.
